@@ -3,11 +3,12 @@ target/
 !**/src/main/**/target/
 !**/src/test/**/target/
 .kotlin
-.jar
-.zip
-.class
-.war
+*.jar
+*.zip
+*.class
+*.war
 *.csv
+out/
 
 ### IntelliJ IDEA ###
 .idea/modules.xml
