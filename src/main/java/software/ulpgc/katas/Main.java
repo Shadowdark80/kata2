@@ -1,6 +1,6 @@
 package software.ulpgc.katas;
 
-import software.ulpgc.katas.application.domain.model.Player;
+import software.ulpgc.katas.application.model.Player;
 import software.ulpgc.katas.application.ports.in.PlayerDeserializer;
 import software.ulpgc.katas.application.ports.out.DataSerializer;
 import software.ulpgc.katas.application.usecases.SalaryPerPoint;
@@ -10,7 +10,6 @@ import software.ulpgc.katas.infrastructure.adapters.ReaderFactory;
 import software.ulpgc.katas.infrastructure.adapters.StreamSerializer;
 
 import java.io.*;
-import java.nio.charset.StandardCharsets;
 import java.util.List;
 import java.util.Map;
 

@@ -1,6 +1,6 @@
 package software.ulpgc.katas.application.usecases;
 
-import software.ulpgc.katas.application.domain.model.Player;
+import software.ulpgc.katas.application.model.Player;
 
 import java.util.LinkedHashMap;
 import java.util.List;

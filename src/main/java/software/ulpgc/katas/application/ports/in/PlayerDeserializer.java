@@ -1,6 +1,6 @@
 package software.ulpgc.katas.application.ports.in;
 
-import software.ulpgc.katas.application.domain.model.Player;
+import software.ulpgc.katas.application.model.Player;
 
 import java.io.IOException;
 import java.io.Reader;

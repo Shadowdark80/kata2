@@ -7,8 +7,8 @@ target/
 *.zip
 *.class
 *.war
-*.csv
 out/
+nba_salary_per_point.csv
 
 ### IntelliJ IDEA ###
 .idea/modules.xml

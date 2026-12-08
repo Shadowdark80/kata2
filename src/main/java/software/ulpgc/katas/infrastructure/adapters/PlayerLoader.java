@@ -1,6 +1,6 @@
 package software.ulpgc.katas.infrastructure.adapters;
 
-import software.ulpgc.katas.application.domain.model.Player;
+import software.ulpgc.katas.application.model.Player;
 import software.ulpgc.katas.application.ports.in.PlayerDeserializer;
 
 import java.io.*;
